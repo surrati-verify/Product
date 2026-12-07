@@ -15,190 +15,11 @@ font-family:Tahoma,sans-serif;
 }
 
 body{
-background:#f5f5f5;
+background:#efefef;
 color:#222;
 }
 
-/* شاشة التحميل */
-
-#loading{
-position:fixed;
-top:0;
-left:0;
-width:100%;
-height:100%;
-background:#f5f5f5;
-display:flex;
-justify-content:center;
-align-items:center;
-z-index:9999;
-}
-
-.loader-card{
-background:#ffffff;
-width:90%;
-max-width:420px;
-padding:40px 30px;
-border-radius:18px;
-text-align:center;
-box-shadow:0 8px 25px rgba(0,0,0,.12);
-}
-
-.loader-logo{
-width:140px;
-margin-bottom:20px;
-}
-
-.spinner{
-width:55px;
-height:55px;
-margin:0 auto;
-border:5px solid #e5e5e5;
-border-top:5px solid #8b0000;
-border-radius:50%;
-animation:spin 1s linear infinite;
-}
-
-.loading-text{
-margin-top:20px;
-font-size:24px;
-font-weight:bold;
-color:#8b0000;
-}
-
-@keyframes spin{
-0%{transform:rotate(0deg);}
-100%{transform:rotate(360deg);}
-}
-
-/* الصفحة */
-
-.header{
-background:#8b0000;
-padding:15px;
-text-align:center;
-box-shadow:0 2px 8px rgba(0,0,0,.15);
-}
-
-.logo{
-max-width:220px;
-width:80%;
-}
-
-.container{
-max-width:500px;
-margin:25px auto;
-padding:15px;
-}
-
-.card{
-background:#fff;
-border-radius:16px;
-padding:20px;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
-text-align:center;
-}
-
-.product-img{
-width:100%;
-max-width:250px;
-border-radius:12px;
-margin-bottom:15px;
-}
-
-.product-name{
-font-size:26px;
-font-weight:bold;
-margin-bottom:10px;
-color:#8b0000;
-}
-
-.success{
-background:#eafaf0;
-border:1px solid #0f9d58;
-color:#0f9d58;
-padding:12px;
-border-radius:10px;
-font-size:18px;
-font-weight:bold;
-margin-bottom:20px;
-}
-
-.info{
-text-align:right;
-margin-top:15px;
-}
-
-.row{
-display:flex;
-justify-content:space-between;
-padding:12px 0;
-border-bottom:1px solid #eee;
-}
-
-.label{
-font-weight:bold;
-}
-
-.value{
-color:#555;
-}
-
-.btn{
-display:block;
-width:100%;
-background:#8b0000;
-color:white;
-text-decoration:none;
-padding:14px;
-border-radius:10px;
-margin-top:20px;
-font-size:18px;
-font-weight:bold;
-}
-
-.btn:hover{
-background:#6d0000;
-}
-
-.footer{
-background:#8b0000;
-color:white;
-padding:30px 20px;
-margin-top:40px;
-text-align:center;
-}
-
-.footer h3{
-margin-bottom:10px;
-}
-
-.footer p{
-line-height:1.8;
-}
-
-@media(max-width:600px){
-
-.product-name{
-font-size:22px;
-}
-
-.row{
-font-size:14px;
-}
-
-.loading-text{
-font-size:20px;
-}
-
-}
-
-</style>
-</head>
-
-<body>
-
-<!-- شاشة التحقق -->
+/* شاشة التحقق */
 
 #loading{
 position:fixed;
@@ -214,25 +35,24 @@ z-index:9999;
 }
 
 .logo-loader{
-text-align:center;
 width:90%;
-max-width:700px;
+max-width:900px;
+text-align:center;
 }
 
 .full-logo{
 width:100%;
-max-width:650px;
-margin-bottom:30px;
+max-width:750px;
 display:block;
-margin-left:auto;
-margin-right:auto;
+margin:auto;
+margin-bottom:35px;
 }
 
 .spinner{
 width:70px;
 height:70px;
 margin:auto;
-border:6px solid #dadada;
+border:6px solid #d8d8d8;
 border-top:6px solid #8b0000;
 border-radius:50%;
 animation:spin 1s linear infinite;
@@ -240,7 +60,7 @@ animation:spin 1s linear infinite;
 
 .loading-text{
 margin-top:25px;
-font-size:44px;
+font-size:42px;
 font-weight:bold;
 color:#8b0000;
 }
@@ -254,14 +74,93 @@ transform:rotate(360deg);
 }
 }
 
+/* صفحة النتيجة */
+
+.header{
+background:#8b0000;
+padding:15px;
+text-align:center;
+}
+
+.logo{
+max-width:220px;
+width:80%;
+}
+
+.container{
+max-width:500px;
+margin:25px auto;
+padding:15px;
+}
+
+.card{
+background:#fff;
+border-radius:20px;
+padding:25px;
+box-shadow:0 5px 15px rgba(0,0,0,.12);
+text-align:center;
+}
+
+.product-img{
+width:100%;
+max-width:250px;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+.product-name{
+font-size:26px;
+font-weight:bold;
+color:#8b0000;
+margin-bottom:15px;
+}
+
+.success{
+background:#eafaf0;
+border:1px solid #0f9d58;
+color:#0f9d58;
+padding:14px;
+border-radius:10px;
+font-size:18px;
+font-weight:bold;
+margin-bottom:20px;
+}
+
+.info{
+text-align:right;
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+border-bottom:1px solid #eee;
+}
+
+.btn{
+display:block;
+width:100%;
+background:#8b0000;
+color:#fff;
+text-decoration:none;
+padding:14px;
+border-radius:10px;
+margin-top:20px;
+font-weight:bold;
+}
+
+.footer{
+background:#8b0000;
+color:white;
+padding:30px;
+margin-top:40px;
+text-align:center;
+}
+
 @media(max-width:600px){
 
 .full-logo{
-max-width:320px;
-}
-
-.loading-text{
-font-size:28px;
+max-width:350px;
 }
 
 .spinner{
@@ -269,7 +168,38 @@ width:55px;
 height:55px;
 }
 
+.loading-text{
+font-size:28px;
 }
+
+.product-name{
+font-size:22px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- شاشة التحقق -->
+
+<div id="loading">
+
+<div class="logo-loader">
+
+<img src="surrti-logo.png" class="full-logo" alt="SURRATI">
+
+<div class="spinner"></div>
+
+<div class="loading-text">
+جاري التحقق...
+</div>
+
+</div>
+
+</div>
 
 <!-- الصفحة -->
 
@@ -281,10 +211,8 @@ height:55px;
 
 <div class="card">
 
-<img
-src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600"
-class="product-img"
-alt="Product">
+<img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600"
+class="product-img" alt="Product">
 
 <div class="product-name">
 عطر عاشق العود
@@ -297,28 +225,28 @@ alt="Product">
 <div class="info">
 
 <div class="row">
-<span class="label">رقم المنتج</span>
-<span class="value">SRT-10258</span>
+<span>رقم المنتج</span>
+<span>SRT-10258</span>
 </div>
 
 <div class="row">
-<span class="label">رقم التشغيلة</span>
-<span class="value">LOT-2026-01</span>
+<span>رقم التشغيلة</span>
+<span>LOT-2026-01</span>
 </div>
 
 <div class="row">
-<span class="label">تاريخ التحقق</span>
-<span class="value">07-12-2026</span>
+<span>تاريخ التحقق</span>
+<span>07-12-2026</span>
 </div>
 
 <div class="row">
-<span class="label">عدد مرات الفحص</span>
-<span class="value">1</span>
+<span>عدد مرات الفحص</span>
+<span>1</span>
 </div>
 
 </div>
 
-<a href="https://surrati.sa" class="btn" target="_blank">
+<a href="https://surrati.sa" target="_blank" class="btn">
 زيارة الموقع الرسمي
 </a>
 
@@ -328,14 +256,10 @@ alt="Product">
 
 <div class="footer">
 
-<img
-src="surrti-logo.png"
-style="max-width:180px;margin-bottom:15px;">
-
-<h3>سرتي للعطور</h3>
+<img src="surrti-logo.png" style="max-width:180px;margin-bottom:15px;">
 
 <p>
-منتج أصلي تم التحقق منه بنجاح عبر نظام التحقق الخاص بسرتي.
+منتج أصلي تم التحقق منه بنجاح عبر نظام سرتي للتحقق.
 </p>
 
 </div>
