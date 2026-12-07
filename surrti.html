@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Surrati Verification</title>
 
 <style>
+
 *{
 margin:0;
 padding:0;
@@ -18,6 +18,60 @@ body{
 background:#f5f5f5;
 color:#222;
 }
+
+/* شاشة التحميل */
+
+#loading{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#f5f5f5;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.loader-card{
+background:#ffffff;
+width:90%;
+max-width:420px;
+padding:40px 30px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 8px 25px rgba(0,0,0,.12);
+}
+
+.loader-logo{
+width:140px;
+margin-bottom:20px;
+}
+
+.spinner{
+width:55px;
+height:55px;
+margin:0 auto;
+border:5px solid #e5e5e5;
+border-top:5px solid #8b0000;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+
+.loading-text{
+margin-top:20px;
+font-size:24px;
+font-weight:bold;
+color:#8b0000;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+/* الصفحة */
 
 .header{
 background:#8b0000;
@@ -101,7 +155,6 @@ border-radius:10px;
 margin-top:20px;
 font-size:18px;
 font-weight:bold;
-transition:.3s;
 }
 
 .btn:hover{
@@ -134,11 +187,34 @@ font-size:22px;
 font-size:14px;
 }
 
+.loading-text{
+font-size:20px;
 }
+
+}
+
 </style>
 </head>
 
 <body>
+
+<!-- شاشة التحقق -->
+
+<div id="loading">
+<div class="loader-card">
+
+<img src="surrti-logo.png" class="loader-logo">
+
+<div class="spinner"></div>
+
+<div class="loading-text">
+جاري التحقق...
+</div>
+
+</div>
+</div>
+
+<!-- الصفحة -->
 
 <div class="header">
 <img src="surrti-logo.png" class="logo" alt="SURRATI">
@@ -151,7 +227,7 @@ font-size:14px;
 <img
 src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600"
 class="product-img"
-alt="Product Image">
+alt="Product">
 
 <div class="product-name">
 عطر عاشق العود
@@ -195,9 +271,9 @@ alt="Product Image">
 
 <div class="footer">
 
-<img src="surrti-logo.png"
-style="max-width:180px;margin-bottom:15px;"
-alt="SURRATI">
+<img
+src="surrti-logo.png"
+style="max-width:180px;margin-bottom:15px;">
 
 <h3>سرتي للعطور</h3>
 
@@ -205,12 +281,21 @@ alt="SURRATI">
 منتج أصلي تم التحقق منه بنجاح عبر نظام التحقق الخاص بسرتي.
 </p>
 
-<p style="margin-top:15px">
-واتساب خدمة العملاء<br>
-+966552601194
-</p>
-
 </div>
+
+<script>
+
+window.onload = function(){
+
+setTimeout(function(){
+
+document.getElementById('loading').style.display='none';
+
+},3000);
+
+};
+
+</script>
 
 </body>
 </html>
