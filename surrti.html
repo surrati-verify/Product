@@ -308,38 +308,6 @@ document.getElementById('loading').style.display='none';
 };
 
 </script>
-const params = new URLSearchParams(window.location.search);
-const code = params.get("code");
 
-fetch("https://script.google.com/macros/s/AKfycbwX80zpntrAXGhq3Igz-kM-uGIN2EC-1HlxbktXFVp6LLZfqIlPp5q_WewbWtvaqM4_/exec?code=" + code)
-
-.then(response => response.json())
-
-.then(data => {
-
-document.querySelector(".product-name").textContent =
-data.productEn;
-
-document.getElementById("productImageContainer").innerHTML =
-`
-<img
-src="${data.image}"
-class="product-img"
-alt="${data.productEn}">
-`;
-
-});
-
-window.onload = function(){
-
-setTimeout(function(){
-
-document.getElementById('loading').style.display='none';
-
-},3000);
-
-};
-
-</script>
 </body>
 </html>
